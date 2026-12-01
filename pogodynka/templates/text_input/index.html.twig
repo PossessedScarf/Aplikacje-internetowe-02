@@ -1,0 +1,17 @@
+{% extends 'base.html.twig' %}
+
+{% block title %}Hello TextInputController!{% endblock %}
+
+{% block body %}
+    <h1>Text Submission Form</h1>
+    {{ form_start(form) }}
+    {{ form_widget(form) }}
+    <button type="submit">Submit</button>
+    {{ form_end(form) }}
+
+    {% if data is not empty %}
+        <h2>Submitted Text:</h2>
+        <p>{{ data }}</p>
+        <p>{{ data|raw }}</p>
+    {% endif %}
+{% endblock %}
